@@ -1,6 +1,8 @@
 # Lectures
 
-[Русский](README_RU.md)
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
 - [01.1. Divided differences](01.1/README.md)
 - [01.2. Finite differences](01.2/README.md)

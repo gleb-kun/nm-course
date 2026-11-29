@@ -1,7 +1,10 @@
 # 03.1. Simple Iteration Method
 
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
+
 Solve systems of linear equations by simple iteration and study convergence.
 
-[LaTeX worksheet (in Russian)](practice03_1_rus.tex)
-
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Folder contents:
+- [LaTeX worksheet (in Russian)](practice03_1_rus.tex).

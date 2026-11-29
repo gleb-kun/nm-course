@@ -1,5 +1,7 @@
 # 09.4. Bézier Curves
 
-Construct Bézier curves from control points and evaluate them using de Casteljau’s algorithm.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Construct Bézier curves from control points and evaluate them using de Casteljau’s algorithm.

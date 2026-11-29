@@ -1,5 +1,7 @@
 # 09.2. Hermite Splines and Shape Preservation
 
-Construct Hermite splines and study preservation of data monotonicity and shape.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Construct Hermite splines and study preservation of data monotonicity and shape.

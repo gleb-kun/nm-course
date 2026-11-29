@@ -1,7 +1,10 @@
 # 04.4. Full Eigenvalue Problem. QR Algorithm
 
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
+
 Compute the spectrum of a matrix using QR iterations and shifts.
 
-[LaTeX worksheet (in Russian)](practice04_4_rus.tex)
-
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Folder contents:
+- [LaTeX worksheet (in Russian)](practice04_4_rus.tex).

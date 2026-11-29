@@ -1,7 +1,10 @@
 # 02.5. QR Decomposition of a Matrix. Rotation and Reflection Methods
 
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
+
 Construct QR decompositions using rotations and reflections.
 
-[LaTeX worksheet (in Russian)](practice02_5_rus.tex)
-
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Folder contents:
+- [LaTeX worksheet (in Russian)](practice02_5_rus.tex).

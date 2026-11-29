@@ -1,5 +1,7 @@
 # 06.2. Systems of Nonlinear Equations
 
-Solve systems of nonlinear equations numerically and study method convergence.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Solve systems of nonlinear equations numerically and study method convergence.

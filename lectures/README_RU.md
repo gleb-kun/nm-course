@@ -1,6 +1,8 @@
 # Лекции
 
-[English](README.md)
+Файлы README:
+- [Русский](README_RU.md),
+- [Английский](README.md).
 
 - [01.1. Разделенные разности](01.1/README_RU.md)
 - [01.2. Конечные разности](01.2/README_RU.md)

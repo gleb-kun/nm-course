@@ -1,5 +1,7 @@
 # 01.2. Machine Arithmetic
 
-Explore number representation, rounding, and the limitations of machine arithmetic.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Explore number representation, rounding, and the limitations of machine arithmetic.

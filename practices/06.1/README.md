@@ -1,5 +1,7 @@
 # 06.1. Nonlinear Equations in One Variable
 
-Find roots of nonlinear equations in one variable numerically.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Find roots of nonlinear equations in one variable numerically.

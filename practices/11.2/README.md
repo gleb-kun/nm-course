@@ -1,7 +1,11 @@
 # 11.2. Composite Quadrature Formulas
 
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
+
 Implement composite quadrature rules and investigate their errors and convergence under grid refinement.
 
-Materials: [English](practice11_2_eng.ipynb) · [Russian](practice11_2_rus.ipynb).
-
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Folder contents:
+- [English](practice11_2_eng.ipynb),
+- [Russian](practice11_2_rus.ipynb).

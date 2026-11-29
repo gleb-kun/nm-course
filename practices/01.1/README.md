@@ -1,5 +1,7 @@
 # 01.1. Computational Errors
 
-Estimate absolute and relative errors and study their propagation in computations.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Estimate absolute and relative errors and study their propagation in computations.

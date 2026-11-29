@@ -1,5 +1,7 @@
 # 15.1. Elliptic Partial Differential Equations
 
-Solve boundary value problems for elliptic partial differential equations numerically.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Solve boundary value problems for elliptic partial differential equations numerically.

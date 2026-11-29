@@ -1,5 +1,7 @@
 # 09.6. Multivariate Splines
 
-Construct spline approximations of functions of several variables.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Construct spline approximations of functions of several variables.

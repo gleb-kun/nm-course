@@ -1,6 +1,8 @@
 # Practical topics
 
-[Русский](README_RU.md)
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
 - [01.1. Computational Errors](01.1/README.md)
 - [01.2. Machine Arithmetic](01.2/README.md)
@@ -35,7 +37,8 @@
 - [10.1. Numerical Differentiation](10.1/README.md)
 - [11.1. Quadrature Formulas](11.1/README.md)
 - [11.2. Composite Quadrature Formulas](11.2/README.md)
-- [12.1. Initial Value Problems for ODEs](12.1/README.md)
+- [12.1. Initial Value Problems for ODEs. Taylor and Euler Methods](12.1/README.md)
+- [12.2. Initial Value Problems for ODEs. Runge–Kutta and Adams Methods](12.2/README.md)
 - [13.1. Boundary Value Problems for ODEs](13.1/README.md)
 - [14.1. Integral Equations of the Second Kind](14.1/README.md)
 - [14.2. Fredholm Integral Equations of the First Kind](14.2/README.md)

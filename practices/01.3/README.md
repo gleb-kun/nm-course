@@ -1,5 +1,7 @@
 # 01.3. Computational Complexity
 
-Estimate operation counts and memory requirements to compare computational algorithms.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Estimate operation counts and memory requirements to compare computational algorithms.

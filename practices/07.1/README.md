@@ -1,5 +1,7 @@
 # 07.1. Least Squares Method
 
-Fit models to data by minimizing the sum of squared residuals.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Fit models to data by minimizing the sum of squared residuals.

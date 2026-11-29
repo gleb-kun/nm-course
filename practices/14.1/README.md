@@ -1,5 +1,7 @@
 # 14.1. Integral Equations of the Second Kind
 
-Solve integral equations of the second kind numerically.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Solve integral equations of the second kind numerically.

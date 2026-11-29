@@ -1,5 +1,7 @@
 # 09.1. Classical Interpolating Splines
 
-Construct classical interpolating splines with prescribed smoothness and boundary conditions.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Construct classical interpolating splines with prescribed smoothness and boundary conditions.

@@ -1,5 +1,7 @@
 # 09.3. Minimal Interpolating Splines
 
-Construct interpolating splines that minimize a prescribed smoothness functional.
+README files:
+- [Russian](README_RU.md),
+- [English](README.md).
 
-[All practical topics](../README.md) · [Русский](README_RU.md)
+Construct interpolating splines that minimize a prescribed smoothness functional.
