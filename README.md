@@ -8,8 +8,8 @@ Some materials are available in both English and Russian. See the README files:
 - [Russian](README_RU.md),
 - [English](README.md).
 
-## Purpose
+## Repository contents
 
-- [Lectures](lectures/README.md)
-- [Practical topics and supporting files](practices/README.md)
+- `lectures/` — general lecture materials.
+- `practices/` — materials for practical works.
 - `literature/` — reference books and supplementary reading.
