@@ -1,0 +1,227 @@
+\documentclass[12pt]{article}
+\usepackage{ucs}
+\usepackage[utf8x]{inputenc}
+\usepackage[T2A]{fontenc}
+\usepackage[russian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{indentfirst}
+\setlength{\emergencystretch}{3em}
+
+\begin{document}
+    \section*{Вычислительный практикум}
+    \section*{Практическое занятие \#13.1. Краевые задачи для ОДУ}
+
+    \subsection*{Постановка задачи}
+
+    Дано уравнение вида
+    \begin{equation}
+        Ly=f\left(x\right),\quad x\in\left(a,b\right),\label{fm1}
+    \end{equation}
+    где $Ly$ может иметь один из двух видов
+    \begin{equation}
+        Ly=-p\left(x\right)y^{\prime\prime}+q\left(x\right)y^{\prime}+r\left(x\right)y\label{fm2}
+    \end{equation}
+    или
+    \begin{equation}
+        Ly=-\left(p\left(x\right)y^{\prime}\right)^{\prime}+q\left(x\right)y^{\prime}+r\left(x\right)y.\label{fm3}
+    \end{equation}
+    Предположим, что коэффициенты, правая часть и решение достаточно гладкие на $[a,b]$. Пусть
+    \begin{equation}
+        p(x)>0,\quad r(x)\geqslant 0,\quad x\in[a,b].
+    \end{equation}
+    Требуется найти решение уравнения (\ref{fm1}), удовлетворяющее граничным условиям
+    \begin{equation}
+        \alpha_1 y\left(a\right)-\alpha_2 y^{\prime}\left(a\right)=\alpha,\quad \left|\alpha_1\right|+\left|\alpha_2\right|\neq 0,\quad \alpha_1\alpha_2\geqslant 0,\label{fm5}
+    \end{equation}
+    \begin{equation}
+        \beta_1 y\left(b\right)+\beta_2 y^{\prime}\left(b\right)=\beta,\quad \left|\beta_1\right|+\left|\beta_2\right|\neq 0,\quad \beta_1\beta_2\geqslant 0.\label{fm55}
+    \end{equation}
+
+
+    \subsection*{Аппроксимация дифференциального уравнения}
+
+    Для оценки погрешности аппроксимации предположим, что $y\in C^4[a,b]$, а для оператора~(\ref{fm3}) также $p\in C^3[a,b]$.
+
+    Зададим основную сетку $x_i=a+ih$, $i=0,\ldots,n$, где $h=(b-a)/n$. Обозначим через $Y_i$ приближение к $y(x_i)$. Воспользуемся следующими формулами численного дифференцирования.
+    \begin{equation}
+        u^{\prime}\left(x_k\right)=\frac{u\left(x_{k+1}\right)-u\left(x_{k-1}\right)}{2h}-\frac{h^2}{6}u^{\prime\prime\prime}\left(\xi\right),\quad \xi\in\left(x_{k-1}, x_{k+1}\right),\label{fm9}
+    \end{equation}
+    \begin{equation}
+        u^{\prime\prime}\left(x_k\right)= \frac{u\left(x_{k-1}\right)-2u\left(x_k\right)+u\left(x_{k+1}\right)}{h^2}-\frac{h^2}{12}u^{\left(4\right)}\left(\xi\right),\quad \xi\in\left(x_{k-1},x_{k+1}\right),\label{fm10}
+    \end{equation}
+    Для (\ref{fm2}) получаем
+    \begin{equation}
+        \begin{aligned}
+        &-p\left(x_i\right)\frac{Y_{i+1}-2Y_i+Y_{i-1}}{h^2}\\
+        &\quad +q\left(x_i\right)\frac{Y_{i+1}-Y_{i-1}}{2h}+r\left(x_i\right)Y_i=f\left(x_i\right),\\
+        &\quad i=1,\ldots,n-1.\label{fm12}
+        \end{aligned}
+    \end{equation}
+    Для (\ref{fm3}) получаем
+    \begin{equation}
+        \begin{aligned}
+        &-\left(p\left(x_i+\frac{h}{2}\right)\frac{Y_{i+1}-Y_i}{h^2}-p\left(x_{i}-\frac{h}{2}\right)\frac{Y_i-Y_{i-1}}{h^2}\right)\\
+        &\quad +q\left(x_i\right)\frac{Y_{i+1}-Y_{i-1}}{2h}+r\left(x_i\right)Y_i=f\left(x_i\right),\\
+        &\quad i=1,\ldots,n-1.\label{fm11}
+        \end{aligned}
+    \end{equation}
+    Перегруппировав коэффициенты при неизвестных $Y_i$, $i=0,1,\ldots,n$, разностные уравнения (\ref{fm12}) и~(\ref{fm11}) можно записать в виде
+    \begin{equation}
+        A_i Y_{i-1} + B_iY_i+C_i Y_{i+1}=G_i,\quad i=1,2,\ldots n-1.
+    \end{equation}
+
+    В обеих формах разностное уравнение во внутренних узлах имеет локальную погрешность аппроксимации $O(h^2)$.
+
+    \subsection*{Аппроксимация граничных условий}
+
+    Две недостающие строки системы получаем из краевых условий~(\ref{fm5}) и~(\ref{fm55}). При $\alpha_2=0$ левое условие задает значение функции (условие Дирихле), при $\alpha_1=0$ — значение производной (условие Неймана), а при двух ненулевых коэффициентах связывает их (условие Робена). Правое условие классифицируется аналогично. При условиях Дирихле на обоих концах основная сетка позволяет задать значения точно.
+    \begin{equation}
+        Y_0=\frac{\alpha}{\alpha_1},\quad Y_n=\frac{\beta}{\beta_1}.
+    \end{equation}
+
+    Рассмотрим аппроксимацию граничных условий с порядком $O\left(h\right)$. Аппроксимируя производные в (\ref{fm5}) и (\ref{fm55}) соответственно
+    \begin{equation}
+        u^{\prime}\left(x_k\right)=\frac{u\left(x_{k+1}\right)-u\left(x_{k}\right)}{h}-\frac{h}{2}u^{\prime\prime}\left(\xi\right),\quad \xi\in\left(x_{k},x_{k+1}\right),
+    \end{equation}
+    и
+    \begin{equation}
+        u^{\prime}\left(x_{k+1}\right)=\frac{u\left(x_{k+1}\right)-u\left(x_{k}\right)}{h}+\frac{h}{2}u^{\prime\prime}\left(\xi\right),\quad \xi\in\left(x_{k},x_{k+1}\right),
+    \end{equation}
+    получим
+    \begin{equation}
+        \alpha_1Y_0-\alpha_2\frac{Y_1-Y_0}{h}=\alpha,\label{fm17}
+    \end{equation}
+    \begin{equation}
+        \beta_1 Y_n+\beta_2\frac{Y_n-Y_{n-1}}{h}=\beta.\label{fm18}
+    \end{equation}
+
+    Односторонние разности дают локальную погрешность $O(h)$ в тех краевых условиях, которые содержат производную.
+
+    Получаем трехдиагональную систему для $n+1$ неизвестных $Y_0,Y_1,\ldots,Y_n$.
+    \begin{equation}
+        \left\{\begin{matrix}
+            &&B_0 Y_0 &+ & C_0 Y_1& =& G_0,&\\
+            A_i Y_{i-1}&+&B_iY_i&+&C_i Y_{i+1}&=&G_i,& i=1,2,\ldots n-1,\\
+            A_n Y_{n-1}&+&B_n Y_n &&&= &G_n.&
+            \end{matrix}\right.
+    \end{equation}
+
+
+
+    Аппроксимируем граничные условия с порядком $O\left(h^2\right)$. Пусть $h=\left(b-a\right)/n$. Вводится сдвинутая сетка $z_i=a-h/2+ih$, $i=0,1,\ldots,n+1$, так что $z_0=a-h/2$, $z_{n+1}=b+h/2$. Крайние узлы являются фиктивными. Обозначим через $V_i$ приближение к $y(z_i)$. Значение функции на каждом конце отрезка приближаем средним по двум соседним узлам, а производную — симметричной разностью. Обе формулы имеют погрешность $O(h^2)$.
+    \begin{equation}
+        \alpha_1\frac{V_0+V_1}{2}-\alpha_2\frac{V_1-V_0}{h}=\alpha,
+    \end{equation}
+    \begin{equation}
+        \beta_1\frac{V_{n+1}+V_n}{2}+\beta_2\frac{V_{n+1}-V_n}{h}=\beta.
+    \end{equation}
+    Для внутренних узлов $z_i$, $i=1,2,\ldots,n$ выписываются разностные уравнения, аппроксимирующие дифференциальное уравнение (\ref{fm1}) в узлах сдвинутой сетки по тем же формулам, что и на основной сетке. Получаем трехдиагональную систему для $n+2$ неизвестных $V_0,V_1,\ldots,V_{n+1}$.
+        \begin{equation}
+        \left\{\begin{matrix}
+            &&B_0 V_{0} &+ & C_0 V_{1}& =& G_0,&\\
+            A_i V_{i-1}&+&B_iV_{i}&+&C_i V_{i+1}&=&G_i,& i=1,2,\ldots n,\\
+            A_{n+1} V_{n}&+&B_{n+1} V_{n+1} &&&= &G_{n+1}.&
+        \end{matrix}\right.\label{fm23}
+    \end{equation}
+
+
+    \subsection*{Задание}
+    Выполните один вариант на отрезке $[-1,1]$. Выведите внутренние и краевые строки обеих трехдиагональных систем. Решите каждую систему при $n=10$ и $n=20$.
+    \begin{enumerate}
+        \item Приведите ОДУ к системе первого порядка и получите эталонное решение библиотечным решателем краевых задач. Повторите расчет с более строгим допуском и проверьте, что изменение эталона в узлах сравнения мало относительно погрешностей разностных решений.
+        \item Кусочно-линейно проинтерполируйте решение на сдвинутой сетке с учетом фиктивных узлов. В узлах основной сетки вычислите для каждой схемы максимальную абсолютную погрешность $E_n$ по отношению к эталону. Приведите в таблице $E_{10}$, $E_{20}$ и наблюдаемый порядок $\log_2(E_{10}/E_{20})$.
+        \item Для $n=20$ постройте общий график эталона и обоих приближений, а отдельно изобразите абсолютные погрешности в узлах. Сопоставьте наблюдаемый порядок с порядками аппроксимации уравнения и краевых условий.
+    \end{enumerate}
+
+    \renewcommand{\refname}{Литература}
+    \begin{thebibliography}{9}
+        \bibitem{lebedeva}
+        Лебедева А. В., Пакулина А. Н. Практикум по методам вычислений. Часть 1. Учебно-методическое пособие. СПб.: Санкт-Петербургский государственный университет, 2021.~156 с.
+
+        \bibitem{Mis}
+        Мысовских И. П. Лекции по методам вычислений: Учебное пособие. СПб.: Издательство Санкт-Петербургского университета, 1998. 472~с.
+
+        \bibitem{lebedeva2}
+        Пакулина А. В. Практикум по методам вычислений. Часть 2. 2-е издание. Учебно-методическое пособие. СПб.: Санкт-Петербургский государственный университет, 2021.~80 с.
+
+        \bibitem{Fadeev}
+        Фаддеев Д. К., Фаддеева В. Н. Вычислительные методы линейной алгебры. М.:  Государственное издательство физико-математической литературы, 1960. 655 с.
+    \end{thebibliography}
+
+
+    \section*{Варианты}
+
+    Во всех вариантах дифференциальное уравнение задано на интервале $(-1,1)$.
+    \begin{enumerate}
+        \item
+        \[
+        \begin{gathered}
+            -\left(\frac{1}{2+x}y'\right)' + \cos(x)y = 1+x,\\
+            y(-1)=0,\quad y(1)=0.
+        \end{gathered}
+        \]
+        \item
+        \[
+        \begin{gathered}
+            -\left(\frac{2+x}{3+x}y'\right)' + (1+\sin x)y = 1-x,\\
+            y'(-1)=0,\quad y'(1)+y(1)=0.
+        \end{gathered}
+        \]
+        \item
+        \[
+        \begin{gathered}
+            -\frac{1}{3-x}y'' + \left(1+\frac{x}{2}\right)y' + e^{x/2}y = 2-x,\\
+            y(-1)=0,\quad y(1)=0.
+        \end{gathered}
+        \]
+        \item
+        \[
+        \begin{gathered}
+            -\left(\frac{2}{2+x}y'\right)' + \frac{1+x}{2}y' + \cos(x/2)y = 1+\frac{x}{2},\\
+            y'(-1)-y(-1)=0,\quad y'(1)=0.
+        \end{gathered}
+        \]
+        \item
+        \[
+        \begin{gathered}
+            -\frac{1}{x+3}y'' - xy' + \ln(2+x)y = 1-\frac{x}{2},\\
+            y'(-1)=0,\quad y'(1)+\frac12 y(1)=0.
+        \end{gathered}
+        \]
+        \item
+        \[
+        \begin{gathered}
+            -\frac{2-x}{x+2}y'' + xy' + (1-\sin x)y = x^2,\\
+            y(-1)=0,\quad y(1)=0.
+        \end{gathered}
+        \]
+        \item
+        \[
+        \begin{gathered}
+            -\frac{4+x}{5+2x}y'' + \left(\frac{x}{2}-1\right)y' + (1+e^{x/2})y = 2+x,\\
+            y'(-1)=0,\quad y'(1)+2y(1)=0.
+        \end{gathered}
+        \]
+        \item
+        \[
+        \begin{gathered}
+            -\frac{4-x}{5-2x}y'' + \frac{1-x}{2}y' + \frac12\ln(3+x)y = 1+\frac{x}{3},\\
+            y(-1)=0,\quad y(1)=0.
+        \end{gathered}
+        \]
+        \item
+        \[
+        \begin{gathered}
+            -\frac{6+x}{7+3x}y'' - \left(1-\frac{x}{2}\right)y' + \left(1+\frac12\cos x\right)y = 1-\frac{x}{3},\\
+            y'(-1)-2y(-1)=0,\quad y'(1)=0.
+        \end{gathered}
+        \]
+        \item
+        \[
+        \begin{gathered}
+            -\frac{5-x}{7-3x}y'' - \frac{1-x}{2}y' + \left(1+\frac12\sin x\right)y = \frac12+\frac{x}{2},\\
+            y'(-1)=0,\quad 2y'(1)+3y(1)=0.
+        \end{gathered}
+        \]
+    \end{enumerate}
+\end{document}
