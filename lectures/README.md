@@ -18,3 +18,6 @@ Topics:
 - [07.3. Stability, Systems of ODEs, and Stiff Problems](07.3/)
 - [08.1. Boundary value problems for the one-dimensional steady-state heat equation](08.1/)
 - [08.2. Numerical methods for two-point boundary value problems](08.2/)
+- [09.1. Integral Equations. Fredholm Theory and the Quadrature Method](09.1/)
+- [09.2. Numerical Methods for Fredholm Integral Equations](09.2/)
+- [09.3. Ill-Posed Problems and Tikhonov Regularization](09.3/)
