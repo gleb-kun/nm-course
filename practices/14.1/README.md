@@ -4,4 +4,9 @@ README files:
 - [Russian](README_RU.md),
 - [English](README.md).
 
-Solve integral equations of the second kind numerically.
+Solve Fredholm and Volterra integral equations of the second kind by mechanical quadrature.
+
+Folder contents:
+- [English notebook](practice14_1_eng.ipynb),
+- [Russian notebook](practice14_1_rus.ipynb),
+- [LaTeX worksheet (in Russian)](practice14_1_rus.tex).
