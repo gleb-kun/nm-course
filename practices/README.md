@@ -42,7 +42,7 @@ Topics:
 - [12.2. Initial Value Problems for ODEs. Runge–Kutta and Adams Methods](12.2/)
 - [13.1. Boundary Value Problems for ODEs](13.1/)
 - [14.1. Integral Equations of the Second Kind](14.1/)
-- [14.2. Fredholm Integral Equations of the First Kind](14.2/)
+- [14.3. Fredholm Integral Equations of the First Kind](14.3/)
 - [15.1. Elliptic Partial Differential Equations](15.1/)
 - [15.2. Parabolic Partial Differential Equations](15.2/)
 - [15.3. Hyperbolic Partial Differential Equations](15.3/)
