@@ -8,5 +8,4 @@ Conditioning of linear systems, minimum-norm least-squares solutions, and regula
 
 Folder contents:
 - [English notebook](lecture09_3_eng.ipynb),
-- [Russian notebook](lecture09_3_rus.ipynb),
-- [Lecture script (in English)](speech09_3_eng.odt).
+- [Russian notebook](lecture09_3_rus.ipynb).
