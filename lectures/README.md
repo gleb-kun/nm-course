@@ -21,3 +21,4 @@ Topics:
 - [09.1. Integral Equations. Fredholm Theory and the Quadrature Method](09.1/)
 - [09.2. Numerical Methods for Fredholm Integral Equations](09.2/)
 - [09.3. Ill-Posed Problems and Tikhonov Regularization](09.3/)
+- [10.1. Finite Element Methods for Boundary Value Problems and Fredholm Integral Equations](10.1/)
